@@ -1,5 +1,5 @@
 ---
-title: "Session 39"
+title: "Session 39: Sangvuarios Pt. 1"
 banner: "![[Cyrene Book-banner.png]]"
 banner-height: 140
 banner-y: 50

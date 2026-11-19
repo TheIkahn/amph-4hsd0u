@@ -61,4 +61,4 @@ Every session so far, newest at the bottom.
 
 ### Arc 6 (Session 38-)
 - [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 38 - Return to Tartarus|Session 38: Return to Tartarus]] · 11/10/26 · *1 Everday*
-- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 39|Session 39]] · 11/17/26 · *1 Everday*
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 39 - Sangvuarios Pt. 1|Session 39: Sangvuarios Pt. 1]] · 11/17/26 · *1 Everday*
