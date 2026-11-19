@@ -18,7 +18,11 @@ import os, re, shutil, sys
 sys.stdout.reconfigure(encoding='utf-8')
 src, dst = sys.argv[1], sys.argv[2]
 # optional: a newer Journal.md to use instead of the vault's copy (the user's personal notes)
+# (used only when it was edited more recently than the vault's Journal.md)
 JOURNAL = sys.argv[3] if len(sys.argv) > 3 and os.path.exists(sys.argv[3]) else None
+if JOURNAL and os.path.getmtime(JOURNAL) <= os.path.getmtime(os.path.join(src, 'Journal.md')):
+    JOURNAL = None
+print('journal from:', JOURNAL or os.path.join(src, 'Journal.md'))
 SKIP_EXT = {'.mp4', '.canvas'}
 TITLES = {'A_Travelers_Guide_to_the_Light_Calendar.md': "A Traveler's Guide to the Light Calendar"}
 
@@ -56,7 +60,7 @@ def drop_portrait(text):
 # ---------- Journal ----------
 NUMS = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9,
         'ten': 10, 'eleven': 11, 'twelve': 12, 'thirteen': 13, 'fourteen': 14, 'fifteen': 15, 'sixteen': 16,
-        'seventeen': 17, 'eighteen': 18, 'nineteen': 19, 'twenty': 20, 'thirty': 30, 'forty': 40, 'fifty': 50}
+        'seventeen': 17, 'eighteen': 18, 'nineteen': 19, 'twenty': 20, 'thirty': 30, 'forty': 40, 'fourty': 40, 'fifty': 50}
 
 
 def words_to_int(w):
@@ -109,8 +113,14 @@ def split_journal(text, out):
         if cur is not None:
             cur['lines'].append(line)
 
-    # drop placeholders for sessions not played yet (Session Thirty-Nine: [])
-    sessions = [s for s in sessions if s['name'].replace('[]', '').strip()]
+    # drop placeholders for sessions not played yet: no title and nothing written past the
+    # date / MVP / weather lines. A session with a write-up but no title yet is kept.
+    def written(s):
+        body = [l for l in s['lines'] if l.strip()]
+        return len(body) > 3
+    for s in sessions:
+        s['name'] = s['name'].replace('[]', '').strip()
+    sessions = [s for s in sessions if s['name'] or written(s)]
     for s in sessions:
         s['days'] = session_days(s['lines'])
         if s['num'] in SESSION_DAYS:
@@ -124,8 +134,9 @@ def split_journal(text, out):
         return safe(label)
 
     for s in sessions:
-        s['title'] = f"Session {s['num']}: {s['name']}" if s['num'] else s['name']
-        s['file'] = f"Session {s['num']:02d} - {safe(s['name'])}" if s['num'] else safe(s['name'])
+        name = s['name'] or 'Untitled'
+        s['title'] = (f"Session {s['num']}: {s['name']}" if s['name'] else f"Session {s['num']}") if s['num'] else name
+        s['file'] = (f"Session {s['num']:02d} - {safe(s['name'])}" if s['name'] else f"Session {s['num']:02d}") if s['num'] else safe(name)
         s['path'] = '/'.join(['Journal', folder(s['act']), folder(s['arc']), s['file']])
 
     for i, s in enumerate(sessions):

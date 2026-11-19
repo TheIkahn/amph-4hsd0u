@@ -20,7 +20,7 @@ title: "Hyacinthia"
 > | | |
 > | :-- | :-- |
 > | **Race / Species** | Possibly human |
-> | **Gender** | Listed as male in the Doc |
+> | **Gender** | Female |
 > | **Also Known As** | Hyacine. Cynthia05 (stream handle) |
 > | **Titan** | [[Aquila]]: sky, freedom, wind, foundation |
 > | **Age** | Unknown |
@@ -49,9 +49,6 @@ title: "Hyacinthia"
 > - **Session 12.** Phainon mentions she uses Teleslates for streaming, as Cynthia05.
 > - **Session 13.** Mydeimos suggests she'd be a good fit for Franzen and Velkhi to train with.
 > - **Session 24.** Arrives with the other Heirs for Aglaea's address.
-
-> [!info]- 📌 Trivia / Facts
-> - The Doc's identity table lists her as male while the rest of the notes say "she". Worth checking.
 
 > [!question]- ❓ Open Questions
 > - What is the Twilight Courtyard in her prophecy?

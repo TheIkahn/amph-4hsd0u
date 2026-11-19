@@ -7,7 +7,7 @@ banner-y: 40
 A record of our campaign in **Amphoreus**, a dying land of twelve Titans, where the Chrysos Heirs chase the coreflames to hold back the Black Tide.
 
 > [!tip] Latest session
-> [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 38 - Return to Tartarus|Session 38: Return to Tartarus]] · 11/10/26
+> [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 39|Session 39]] · 11/17/26
 > 
 > [[Journal/index|Read the whole journal →]]
 
