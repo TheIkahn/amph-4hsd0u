@@ -51,4 +51,4 @@ title: "Hyacinthia"
 > - **Session 24.** Arrives with the other Heirs for Aglaea's address.
 
 > [!question]- ❓ Open Questions
-> - What is the Twilight Courtyard in her prophecy?
+> - What is the [[Twilight Courtyard]] in her prophecy?

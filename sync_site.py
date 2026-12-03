@@ -383,6 +383,9 @@ def home(sessions, today=None):
             '- **Chrysos Heirs:** ' + ' · '.join(f'[[{h}]]' for h in heirs),
             '- **Titans:** [[Cerces]] · [[Georios]] · [[Janus]] · [[Kephale]] · [[Talanton]]',
             '- **Skyfire Dragons:** [[Commander Deva]] · [[Ione Kalyx]] · [[Jossum]]',
+            *([('- **Lore:** ' + ' · '.join(f'[[{os.path.splitext(f)[0]}]]' for f in sorted(os.listdir(os.path.join(dst, 'Lore')))
+                                              if f.endswith('.md') and f != 'index.md'))]
+              if os.path.isdir(os.path.join(dst, 'Lore')) else []),
             "- **Reference:** [[Calendar|The Light Calendar]] · "
             "[[A_Travelers_Guide_to_the_Light_Calendar|A Traveler's Guide to the Light Calendar]]", '']
     return '\n'.join(out)
@@ -527,6 +530,9 @@ def galleries(tracker):
     pl = os.path.join(dst, 'Places of Interest')
     if os.path.isdir(pl):
         write_index(pl, 'Places of Interest', 'Where the story has taken us.', cards(pl, md_pages(pl)))
+    lo = os.path.join(dst, 'Lore')
+    if os.path.isdir(lo):
+        write_index(lo, 'Lore', 'Peoples, powers, gods and legends we have run into.', cards(lo, md_pages(lo)))
     pa = os.path.join(dst, 'Party')
     if os.path.isdir(pa):
         current = [p for p in md_pages(pa)]
@@ -1128,6 +1134,14 @@ for root, dirs, files in os.walk(src):
                 t = drop_portrait(lift_title(t))
             if out_rel.startswith('Party/'):
                 t = add_progress(t, tracker.get(stem))
+            # companions have no page of their own: link them to their owner's sheet
+            for comp, owner in COMPANIONS.items():
+                def comp_link(line, comp=comp, owner=owner):
+                    # inside a table the alias bar has to be escaped or it splits the cell
+                    bar = '\\|' if line.lstrip('> ').startswith('|') else '|'
+                    return re.sub(r'\[\[' + comp + r'(\\?\|[^\]]*)?\]\]',
+                                  lambda m: f'[[{SHEET_DIR}/{owner} (Sheet){bar}{comp}]]', line)
+                t = '\n'.join(comp_link(l) for l in t.split('\n'))
             if f in TITLES:
                 t = set_title(t, TITLES[f])
             open(d, 'w', encoding='utf-8', newline='\n').write(t)

@@ -7,7 +7,7 @@ banner-fade: -65
 icon-image: "![[Mydeimos-icon.png]]"
 tags: [npc, lorekeeper, chrysos-heir]
 source: "LoreKeeper Notes - Astreas 4 (Google Doc)"
-updated: 2026-11-11
+updated: 2026-12-03
 title: "Mydeimos"
 ---
 *Character · NPC · Chrysos Heir*
@@ -26,21 +26,27 @@ title: "Mydeimos"
 > | **Affiliation** | Chrysos Heir. From Castrum Kremnos |
 > | **Status** | Alive |
 > | **First Seen** | Session 2 / Okhema |
-> | **Last Seen** | Session 24 / Okhema |
+> | **Last Seen** | Session 41 / Okhema baths |
 
 > [!abstract] 🎭 Appearance & Personality
-> **Appearance:** Blonde-red hair, orange eyes, red flame-like markings imbued into his skin. Gold armour on his lower half with blue accents, and matching jewellery. Carries a bident. Three to four inches taller than Yuichi.
+> **Appearance:** Blonde-red hair, orange eyes, red flame-like markings on his skin, which are brands, not tattoos: Strife branded him. Scars, and golden blood. Gold armour on his lower half with blue accents, and matching jewellery. Carries a bident. Three to four inches taller than Yuichi.
 >
 > **Personality:** Rowdy but tempered. Proud of his strength. Blunt, brutal, and loyal to his own code.
 
 > [!note] 📜 Background & History
 > **Known history:** Born in Castrum Kremnos, a nation that worships Nikador and believes conflict is the highest form of truth. It is called the "Capital of Might" and has earned the name "Bloodbathed Battlefront" for its constant warfare. Mydeimos was recognized as an Heir after single-handedly defending a border fort against an Abyss incursion for three days.
 >
+> As a child he was thrown into the [[River of Souls]]. That is where his scars and golden blood come from.
+>
+> **What he wants:** to go back to his homeland and help against [[Nikador]]'s ravaging. His coreflame is not the next one we chase.
+>
 > **Prophecy:**
 > > "The undying Mydeimos, the lion apart from the rest. O Chrysos Heir that seeks the Coreflame of Strife, you must suffer a thousand deaths, be bathed in blood on the path home, and bear the madness of fate alone, for one must slay a god to become one. Iron-hooves pound across the wilderness for the campaign, and must eventually soak in the blood of their homeland."
 
 > [!tip] 🤝 Relationships
 > **Allies / Friends:** [[Aglaea]], [[Phainon]], [[Castorice]], [[Tribios]].
+>
+> **Seen with:** [[Aktor]], Dorios and Mace at the baths (Session 41).
 >
 > **Enemies / Rivals:** The Black Tide, the Evernight.
 
@@ -50,6 +56,7 @@ title: "Mydeimos"
 > - **Session 13.** Fights the party alongside Phainon and throws Kenkai into Caledor. Suggests Hyacinthia as a good fit for Franzen and Velkhi. Agrees to train anyone who needs it, starting at 5 a.m.
 > - **Session 17.** Arrives with Phainon after the Nexus fight.
 > - **Session 33.** Relaxing in the indoor springs with Phainon. Will travel with the party on the next Flame-Chase, and agrees to train Yuichi further.
+> - **Session 41 (Everyone Has Somewhere to Be).** At the baths with Phainon, Aktor, Dorios and Mace when Kenkai arrives with bread. Explains his brands and the River of Souls. We learn there is a trial for anyone who wants to claim a coreflame. Phainon says the next Flame-Chase goes to [[Styxia]] with Mydeimos and Castorice.
 
 > [!info]- 📌 Trivia / Facts
 > - Considered the most physically powerful Heir in raw endurance and strength.
@@ -59,3 +66,5 @@ title: "Mydeimos"
 > [!question]- ❓ Open Questions
 > - What were the weapons stolen from Castrum Kremnos, and were they recovered?
 > - What does his prophecy mean by soaking in "the blood of their homeland"?
+> - Why did being thrown into the River of Souls give him golden blood?
+> - What is the trial for claiming a coreflame?

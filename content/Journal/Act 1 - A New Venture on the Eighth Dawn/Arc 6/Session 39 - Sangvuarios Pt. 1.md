@@ -54,4 +54,4 @@ Yuichi bled 19 at the top of the round. Caledor acted first and answered the orb
  Yuichi bled 8 and then, on a natural 20, stopped bleeding. Caledor drove his Freezing Gladius into a third orb for 2 and took 11 from its pull in return. Franzen widened his aura again and read from the Aegis of Rotating Scripture. The first reading faltered, the second took hold completely, and its ward settled over him and Zuzros. His bleed took another 18. Zuzros taunted the dragon once more and then, on a natural 20, threw the Blood Dragon to the ground. Sir Caerwyn was On the Hunt at once. Zuzros spent the rest of his turn on Transfer Vitality, 14 to Franzen and 13 to Yuichi. The dragon's turn had only begun, with Zuzros bleeding 9 and Sangvuarios drawing in another 19, when the session stopped.
 
 ---
-← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 38 - Return to Tartarus|Session 38: Return to Tartarus]]
+← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 38 - Return to Tartarus|Session 38: Return to Tartarus]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 40 - Sangvuarios Pt. 2|Session 40: Sangvuarios Pt. 2]] →

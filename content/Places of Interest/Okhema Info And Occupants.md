@@ -26,6 +26,8 @@ title: "Okhema"
 > - **The Dressmaster's Quarters:** Aglaea's weaving chambers, where she makes boss weapons.
 > - **The forge:** run by [[Kiron]].
 > - **Skyfire HQ:** deep in the city near the palace.
+> - **[[Brass Orthograph]]:** a clockwork workshop in the market district, kept by Mityphon.
+> - **[[Bronze Laurel]]:** the fighters' guild, run by Aktor.
 > - **The statue of Kephale:** a giant figure holding up the planet with his hands.
 
 > [!tip] ◎ People
@@ -38,6 +40,9 @@ title: "Okhema"
 > - **[[Thessil Vane]]** (Neutral): head chairman of the civic engineering committee.
 > - **[[Caenis]]** (Opposed): speaker against Aglaea.
 > - **[[Linnilae]]** (Allied): our staff at the Philoxenion.
+> - **[[Mityphon]]** (Allied): Antikytheran keeper of the Brass Orthograph.
+> - **[[Aktor]]** (Neutral): runs the Bronze Laurel.
+> - **[[Degenbrecher]]** (Neutral): self-proclaimed mightiest warrior of the Skyfire Dragons.
 
 > [!example]- 🎲 History with the party
 > - **Arrival.** Ione Kalyx led us out of the Metaxy and through a cheering crowd to registration and the Tri-Lamp house.

@@ -7,7 +7,7 @@ banner-fade: -65
 icon-image: "![[Castorice-icon.png]]"
 tags: [npc, lorekeeper, chrysos-heir]
 source: "LoreKeeper Notes - Astreas 4 (Google Doc)"
-updated: 2026-11-11
+updated: 2026-12-03
 title: "Castorice"
 ---
 *Character · NPC · Chrysos Heir*
@@ -34,7 +34,7 @@ title: "Castorice"
 > **Personality:** Very mild. Speaks calmly, often without much tone. Often sleepy, and a heavy sleeper. Dislikes crowds.
 
 > [!note] 📜 Background & History
-> **Known history:** Little is known. Records say she was "found" near the River of Souls in Janusopolis as a child, already bearing the mark of an Heir. She doesn't speak of her past, though she told Mayuri she is from [[Aidonia]], a land far to the north that worships Death (Session 12).
+> **Known history:** Little is known. Records say she was "found" near the River of Souls in Janusopolis as a child, already bearing the mark of an Heir. See [[River of Souls]]. She doesn't speak of her past, though she told Mayuri she is from [[Aidonia]], a land far to the north that worships Death (Session 12).
 >
 > **Prophecy:**
 > > "The land that reveres death, Aidonia, where snow falls endlessly, has today drifted into a sweet slumber. Castorice, daughter of the River of Souls, Chrysos Heir in search of the 'Death' Coreflame, sets forth. You must guard the lament of souls and embrace the solitude of destiny. Life and death are but a journey. When the butterfly alights on the branch, what withers will bloom anew."
@@ -54,6 +54,7 @@ title: "Castorice"
 > - **Session 13.** Leaves the spar early for the library with Mayuri and Sora.
 > - **Session 19.** Anaxagoras suggests Mayuri ask Castorice about her ailment.
 > - **Session 24.** Sees the same visions of the psychopomp that Mayuri does, and says she can see the end of Okhema. Offers Mayuri her hand, and Mayuri survives the touch. Can't sense Mayuri's death (Mayuri is "fractured") or Caerwyn's (he already died in a past life). Mayuri's codex shows a private conversation Castorice had about Aglaea, which leaves her dumbfounded.
+> - **Session 41.** Phainon says the next Flame-Chase heads to [[Styxia]] with Mydeimos and Castorice. Of the two coreflames there, one is hers.
 
 > [!info]- 📌 Trivia / Facts
 > - Feels most comfortable in Janusopolis, beside the River of Souls.
@@ -63,3 +64,4 @@ title: "Castorice"
 > [!question]- ❓ Open Questions
 > - Why didn't touching Mayuri kill her?
 > - What is the end of Okhema that she sees?
+> - Her coreflame is Death, so why is it in Styxia?

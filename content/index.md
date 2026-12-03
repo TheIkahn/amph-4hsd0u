@@ -7,12 +7,12 @@ banner-y: 40
 A record of our campaign in **Amphoreus**, a dying land of twelve Titans, where the Chrysos Heirs chase the coreflames to hold back the Black Tide.
 
 > [!tip] Latest session
-> [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 39 - Sangvuarios Pt. 1|Session 39: Sangvuarios Pt. 1]] · 11/17/26
+> [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 41 - Everyone Has Somewhere to Be|Session 41: Everyone Has Somewhere to Be]] · 12/1/26
 > 
 > [[Journal/index|Read the whole journal →]]
 
 > [!calendar] Today in Amphoreus
-> **Pyrodas, 1 Month of Everday, 4931** · [[Calendar|Open the Light Calendar →]]
+> **Mnemodas, 3 Month of Everday, 4931** · [[Calendar|Open the Light Calendar →]]
 
 ## The Party
 
@@ -30,4 +30,5 @@ A record of our campaign in **Amphoreus**, a dying land of twelve Titans, where 
 - **Chrysos Heirs:** [[Aglaea]] · [[Anaxagoras]] · [[Castorice]] · [[Cerydra]] · [[Cipher]] · [[Hyacinthia]] · [[Hysilens]] · [[Mydeimos]] · [[Phainon]] · [[Terravox]] · [[Tribios]]
 - **Titans:** [[Cerces]] · [[Georios]] · [[Janus]] · [[Kephale]] · [[Talanton]]
 - **Skyfire Dragons:** [[Commander Deva]] · [[Ione Kalyx]] · [[Jossum]]
+- **Lore:** [[Antikytherans]] · [[Bramble Paths]] · [[Kleos]] · [[Pharasma]]
 - **Reference:** [[Calendar|The Light Calendar]] · [[A_Travelers_Guide_to_the_Light_Calendar|A Traveler's Guide to the Light Calendar]]

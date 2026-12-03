@@ -25,8 +25,8 @@ title: "Sir Caerwyn Kyrn"
 > | **Ancestry** | Dullahan (Wretched) |
 > | **Class** | Gunslinger · Slayer |
 > | **Background** | Gunsmith |
-> | **Faith** | Pharasma |
-> | **Steed** | Vireloth |
+> | **Faith** | [[Pharasma]] |
+> | **Steed** | [[Party/Character Sheets/Sir Caerwyn Kyrn (Sheet)\|Vireloth]] (stats on his character sheet) |
 > | **Home** | Elderglen Hollow |
 > | **Level** | 8 |
 
@@ -39,6 +39,10 @@ title: "Sir Caerwyn Kyrn"
 
 > [!tip] 🤝 Ties
 > **Told to come to her at the end of his road:** [[Castorice]]. **Fought beside:** [[Tobari]].
+
+> [!abstract]- 🐴 Vireloth
+> Sir Caerwyn's dread horse, and the one who chose this trip. He can talk.
+> - Okhema's children have decided he eats babies, and the rumor has upset him. In Session 41 he came into the kitchen being aggressive toward Kenkai over it; Kenkai doesn't remember where the rumor started. They agreed Vireloth and Sir Caerwyn would make friends around town so people see they aren't scary.
 
 ## 🎯 Personal Quests
 
