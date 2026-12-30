@@ -7,7 +7,7 @@ icon-image: "![[Cyrene Book-icon.png]]"
 played: "10/27/26"
 tags: [session]
 ---
-*Arc 5: The Ring of Sigils (Session 33-37)*
+*Arc 5: Between the flame chase (Session 33-42)*
 
 Selenodas, 28 Month of Joy, 4931 (Wevdas, 28 Phareon, 808)
 Franzen got MVP 
@@ -22,4 +22,4 @@ Then before it can recover the party lands more attacks and Kenkai manages to la
 After the arduous fight the batterd party turned to address Tobari, Yuichi and Kenkai did most of the talking with and interjection from Franzen. Ultimately from conversing we find that Tobari is an incredibly old/Powerful Kitsune whom also exiled from Yuichi's homeland. He arrived thru some gateway in search of the flame chase not to dissimilar to our own predicament. After gently but firmly declining to join us, we provide directions to Okhema and that he could utilize the Metaxi to shorten his journey. After parting ways the party closes in on the rings pinged location which is a cluster of three twisted elven buildings. we manage to climb thru the second story window of the pinged building. we do this to avoid the Stelewardens flanking either side of the main door. inside we find a central courtyard like room that we decide would be perfect to setup a much needed campsite in.
 
 ---
-← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 35 - The Seam-Mother|Session 35: The Seam-Mother]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 37 - The Horologion|Session 37: The Horologion]] →
+← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 35 - The Seam-Mother|Session 35: The Seam-Mother]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 37 - The Horologion|Session 37: The Horologion]] →

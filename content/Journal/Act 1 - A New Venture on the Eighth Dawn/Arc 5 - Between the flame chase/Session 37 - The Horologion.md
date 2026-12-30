@@ -7,7 +7,7 @@ icon-image: "![[Cyrene Book-icon.png]]"
 played: "11/3/26"
 tags: [session]
 ---
-*Arc 5: The Ring of Sigils (Session 33-37)*
+*Arc 5: Between the flame chase (Session 33-42)*
 
 Selenodas, 28 Month of Joy, 4931 (Wevdas, 28 Phareon, 808)
 Caledor got MVP 
@@ -37,4 +37,4 @@ Caledor invests in the ring and the puts his hand near the sigil and theres a bl
 We notice the disc has some sort of runes that are written similar to how caledor writes his own notes. however these ones are not known to us. left with nothing else as the ring pointed to the disc. we decide to head back to Okhema. 
 
 ---
-← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 36 - The Seam-Mother Pt. 2|Session 36: The Seam-Mother Pt. 2]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 38 - Return to Tartarus|Session 38: Return to Tartarus]] →
+← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 36 - The Seam-Mother Pt. 2|Session 36: The Seam-Mother Pt. 2]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 38 - Return to Tartarus|Session 38: Return to Tartarus]] →

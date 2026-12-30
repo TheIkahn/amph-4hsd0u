@@ -7,7 +7,7 @@ icon-image: "![[Cyrene Book-icon.png]]"
 played: "10/13/26"
 tags: [session]
 ---
-*Arc 5: The Ring of Sigils (Session 33-37)*
+*Arc 5: Between the flame chase (Session 33-42)*
 
 Selenodas, 28 Month of Joy, 4931 (Wevdas, 28 Phareon, 808)
 No MVP, No homework last session
@@ -18,4 +18,4 @@ We pick up this session learning about the new Astrean Command Center (Thanks Ha
 After combat, mayuri points out that she triangulated the ring compass and surmised that its a 90 mile hike. a little defeated by the long hike we go back to okhema to resupply and then take the metaxy. we take the one thats next to the janusopolis temple as its the closest. While walking down we are disturbed by some skitterlings and abyss beast. during the middle of the fight a person in the distance closes in. this is the person that Mayuri felt their presence and who Yuichi was looking for.  
 
 ---
-← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 33 - A Quiet Day in Okhema|Session 33: A Quiet Day in Okhema]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 35 - The Seam-Mother|Session 35: The Seam-Mother]] →
+← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 33 - A Quiet Day in Okhema|Session 33: A Quiet Day in Okhema]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 35 - The Seam-Mother|Session 35: The Seam-Mother]] →

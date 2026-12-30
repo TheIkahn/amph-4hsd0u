@@ -7,7 +7,7 @@ banner-fade: -65
 icon-image: "![[Phainon-icon.png]]"
 tags: [npc, lorekeeper, chrysos-heir]
 source: "LoreKeeper Notes - Astreas 4 (Google Doc)"
-updated: 2026-11-11
+updated: 2026-12-30
 title: "Phainon"
 ---
 *Character · NPC · Chrysos Heir · The Deliverer*
@@ -27,7 +27,7 @@ title: "Phainon"
 > | **Affiliation** | Chrysos Heir. From Aedes Elysiae |
 > | **Status** | Alive |
 > | **First Seen** | Session 11 / Okhema |
-> | **Last Seen** | Session 27 / Janusopolis |
+> | **Last Seen** | Session 42 / Okhema |
 
 > [!abstract] 🎭 Appearance & Personality
 > **Appearance:** White hair, blue-green eyes, draped in layers of cloth that flow in the wind. Wields a 7 ft sword called Dawnmaker that he summons at will.
@@ -57,10 +57,13 @@ title: "Phainon"
 > - **Session 26.** Mutters "the Black Tide" at a carving, and lights the braziers of Janus's vault. His blade reacts to a Dawnspeaker of Kephale.
 > - **Session 27.** Carries the unconscious Tribios out after Janus dies. Warns that the third Fate Titan may be inside the temple.
 > - **Session 33.** Pleased to hear Terravox is heading home and suggests a welcoming party. Says Mydeimos will join our next Flame-Chase.
+> - **Session 41.** At the baths with Mydeimos. Tells Kenkai the next Flame-Chase goes to [[Styxia]] with Mydeimos and Castorice.
+> - **Session 42 (A Toast to Tribios).** Dances at the party.
 
 > [!info]- 📌 Trivia / Facts
 > - Has more willpower than any other current Chrysos Heir.
 > - Dislikes being watched by crowds.
+> - Hums without knowing it. Mayuri has a photo.
 > - Dawnmaker can make a 90 ft light in which the Evernight can't harm anyone.
 > - Will be the last Heir to claim his coreflame.
 > - The Dawnspeaker in Session 26 said Kephale willingly gave up his coreflame.

@@ -7,7 +7,7 @@ icon-image: "![[Cyrene Book-icon.png]]"
 played: "11/24/26"
 tags: [session]
 ---
-*Arc 6 (Session 38-)*
+*Arc 5: Between the flame chase (Session 33-42)*
 
 Pyrodas, 1 Month of Everday, 4931 (Middas, 1 Calantheion, 808)
 Franzen Bonotelli got MVP 
@@ -28,4 +28,4 @@ We continue right where we left off in the middle of combat. when the Sangvuario
 we learn that the 2nd floor doesnt unlock for another 48 hours. 
 
 ---
-← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 39 - Sangvuarios Pt. 1|Session 39: Sangvuarios Pt. 1]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 41 - Everyone Has Somewhere to Be|Session 41: Everyone Has Somewhere to Be]] →
+← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 39 - Sangvuarios Pt. 1|Session 39: Sangvuarios Pt. 1]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 41 - Everyone Has Somewhere to Be|Session 41: Everyone Has Somewhere to Be]] →

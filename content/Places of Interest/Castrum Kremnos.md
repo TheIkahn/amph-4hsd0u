@@ -1,7 +1,7 @@
 ---
 tags: [location, lorekeeper]
 source: "Tibits + Journal"
-updated: 2026-11-11
+updated: 2026-12-30
 title: "Castrum Kremnos"
 ---
 *Location · Nation · Flying city*
@@ -23,7 +23,7 @@ title: "Castrum Kremnos"
 > | **Visited** | Not yet |
 
 > [!tip] ◎ People
-> - **[[Mydeimos]]**: born here.
+> - **[[Mydeimos]]**: born here. His father threw him into the river over a prophecy; he walked back and killed him (Session 43).
 > - **Pell**, Kiron's apprentice, used to live here.
 > - **The Furiae**: Kremnoan warriors corrupted at the Abyssal Nexus; some freed ones made it home.
 

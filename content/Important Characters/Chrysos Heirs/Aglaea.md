@@ -7,7 +7,7 @@ banner-fade: -65
 icon-image: "![[Aglaea-icon.png]]"
 tags: [npc, lorekeeper, chrysos-heir]
 source: "LoreKeeper Notes - Astreas 4 (Google Doc)"
-updated: 2026-11-11
+updated: 2026-12-30
 title: "Aglaea"
 ---
 *Character · NPC · Chrysos Heir · Coreflame retrieved*
@@ -27,7 +27,7 @@ title: "Aglaea"
 > | **Coreflame** | Retrieved, long ago |
 > | **Status** | Alive |
 > | **First Seen** | Session 2 / Okhema |
-> | **Last Seen** | Session 25 / Okhema |
+> | **Last Seen** | Session 42 / Okhema |
 
 > [!abstract] 🎭 Appearance & Personality
 > **Appearance:** Blonde hair, blue-green eyes, white dress with golden accents, frilled with bows and ribbons. Decorative olive branches in her hair. Usually attended by headless mannequin maids that carry out tasks for her.
@@ -54,6 +54,7 @@ title: "Aglaea"
 > - **Session 24 (An Address to Okhema).** Gives the public address announcing that the Flame-Chase has begun again and that Phainon is the Deliverer. Afterwards she tells the party there are enemies in the city who want the Flame-Chase too, and confirms she is a demigod.
 > - **Session 25.** Mayuri shows her the codex. Aglaea identifies the private conversation in it as one from about 100 years ago, finds Mayuri's power strange, and asks to see any new conversations that appear.
 > - **Session 33.** Has no word yet on the next Flame-Chase or on the person tied to Yuichi.
+> - **Session 42 (A Toast to Tribios).** Introduces [[Eulimenos]], who will come with us to Styxia. Talks with Mayuri about the book and how Castorice is happier now. Shares a love of fish and brine with Franzen: it appeals to her because it isn't a dish made to satisfy the eye. When Mayuri tells her the book has a new chapter on Tribios, she grows more solemn.
 
 > [!info]- 📌 Trivia / Facts
 > - Runs Okhema politically.

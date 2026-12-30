@@ -343,7 +343,7 @@ def calendar_page(sessions):
 # ---------- Home page ----------
 def home(sessions, today=None):
     latest = sessions[-1] if sessions else None
-    party = ['Caledor', 'Delmore', 'Franzen Bonotelli', 'Kenkai Ventura', 'Mayuri', 'Sir Caerwyn Kyrn',
+    party = ['Delmore', 'Eulimenos', 'Franzen Bonotelli', 'Kenkai Ventura', 'Mayuri', 'Sir Caerwyn Kyrn',
              'Yuichi Highrose', 'Zuzros Rhiesis']
     heirs = ['Aglaea', 'Anaxagoras', 'Castorice', 'Cerydra', 'Cipher', 'Hyacinthia', 'Hysilens', 'Mydeimos',
              'Phainon', 'Terravox', 'Tribios']
@@ -392,7 +392,7 @@ def home(sessions, today=None):
 
 
 # ---------- Party progress (skill points + paragon) ----------
-FORMER = {'Ulixes'}
+FORMER = {'Ulixes', 'Caledor'}
 ALIASES = {'ulixies': 'Ulixes', 'ulixes': 'Ulixes', 'zurzros': 'Zuzros Rhiesis', 'zuzros': 'Zuzros Rhiesis',
            'sir caerwyn': 'Sir Caerwyn Kyrn', 'yuichi': 'Yuichi Highrose', 'kenkai': 'Kenkai Ventura',
            'franzen': 'Franzen Bonotelli', 'caledor': 'Caledor', 'delmore': 'Delmore', 'mayuri': 'Mayuri'}
@@ -1018,7 +1018,7 @@ TITANS = {
     'Cerces': ('Creation', 'Reason', 'Anaxagoras'),
     'Mnestia': ('Creation', 'Romance', 'Aglaea'),
 }
-FORMER_MEMBERS = {'Ulixes'}
+FORMER_MEMBERS = FORMER
 
 
 def all_pages():
@@ -1097,6 +1097,20 @@ def fill_missing():
     return made
 
 
+def copy_file(s, d):
+    """Copy a file; very large pictures are shrunk so pages load quickly (the vault keeps the originals)."""
+    if s.lower().endswith('.png') and os.path.getsize(s) > 2_500_000:
+        try:
+            from PIL import Image
+            im = Image.open(s)
+            im.thumbnail((1400, 1400), Image.LANCZOS)
+            im.save(d, optimize=True)
+            return
+        except Exception as e:
+            print('could not shrink', os.path.basename(s), e)
+    shutil.copy2(s, d)
+
+
 # ---------- main ----------
 if os.path.isdir(dst):
     for name in os.listdir(dst):
@@ -1123,7 +1137,7 @@ for root, dirs, files in os.walk(src):
             continue
         out_rel = rel[len('Lorekeeper Notes/'):] if rel.startswith('Lorekeeper Notes/') else rel
         stem = os.path.splitext(f)[0]
-        if out_rel.startswith('Party/') and stem in FORMER:
+        if out_rel.startswith('Party/') and stem in FORMER and f.endswith('.md'):
             out_rel = 'Party/Former Members/' + f
         d = os.path.join(dst, *out_rel.split('/'))
         os.makedirs(os.path.dirname(d), exist_ok=True)
@@ -1146,7 +1160,7 @@ for root, dirs, files in os.walk(src):
                 t = set_title(t, TITLES[f])
             open(d, 'w', encoding='utf-8', newline='\n').write(t)
         else:
-            shutil.copy2(s, d)
+            copy_file(s, d)
         count += 1
 
 sheets_made = build_sheets()

@@ -7,14 +7,17 @@ banner-fade: -65
 icon-image: "![[Caledor-icon.png]]"
 tags: [pc, party, lorekeeper]
 source: "Foundry sheets, character blurbs, quest tracker (2026-11-11)"
-updated: 2026-11-11
+updated: 2026-12-30
 title: "Caledor"
 ---
-*☯️ Party member*
+*☯️ Former party member*
 
 
 > [!quote] At a glance
 > Caledor was born with sorcery already in his blood, a gift his mother despised because he never had to earn it. The one parent who believed in him taught him to wed steel to spell instead. He carries that blade, and that grief, in search of a place where his power is not a thing to be ashamed of.
+
+> [!info] 📍 Where he is now
+> At the [[Grove of Epiphany]]. He took permanent leave from the party to pursue his dreams there (Session 42).
 
 > [!info] 📋 Identity
 > | | |

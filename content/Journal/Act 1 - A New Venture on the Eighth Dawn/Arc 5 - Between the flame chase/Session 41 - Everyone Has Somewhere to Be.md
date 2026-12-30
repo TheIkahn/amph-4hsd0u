@@ -7,7 +7,7 @@ icon-image: "![[Cyrene Book-icon.png]]"
 played: "12/1/26"
 tags: [session]
 ---
-*Arc 6 (Session 38-)*
+*Arc 5: Between the flame chase (Session 33-42)*
 
 Mnemodas, 3 Month of Everday, 4931 (Astardas, 3 Calantheion, 808)
 Zuzros Rhiesis got MVP 
@@ -34,4 +34,4 @@ Lycurgus - another Antikytheran
 all the planets are blessed by Kephale light
 
 ---
-← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 40 - Sangvuarios Pt. 2|Session 40: Sangvuarios Pt. 2]]
+← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 40 - Sangvuarios Pt. 2|Session 40: Sangvuarios Pt. 2]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 42 - A Toast to Tribios|Session 42: A Toast to Tribios]] →

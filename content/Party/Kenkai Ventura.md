@@ -7,7 +7,7 @@ banner-fade: -65
 icon-image: "![[Kenkai Ventura-icon.png]]"
 tags: [pc, party, lorekeeper]
 source: "Foundry sheets, character blurbs, quest tracker (2026-11-11)"
-updated: 2026-11-11
+updated: 2026-12-30
 title: "Kenkai Ventura"
 ---
 *🪏 Party member*
@@ -35,6 +35,9 @@ title: "Kenkai Ventura"
 
 > [!tip] 🤝 Ties
 > **Saved by:** Franzen Bonotelli. **Friends:** [[Jossum]], [[Thessil Vane]]. **Looking for:** Metanoros.
+
+> [!info] 📍 Where he is now
+> On a stealth mission with the Skyfire Dragons. He left ahead of the party and stuck a note at the Philoxenion for Franzen (Session 43).
 
 ## 🎯 Personal Quests
 

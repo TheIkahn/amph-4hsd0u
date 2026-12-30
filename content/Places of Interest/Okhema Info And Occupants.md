@@ -1,7 +1,7 @@
 ---
 tags: [location, lorekeeper]
 source: "Lorekeeper notes + LoreKeeper Notes - Astreas 4 (Google Doc)"
-updated: 2026-11-11
+updated: 2026-12-30
 title: "Okhema"
 ---
 *Location · City · Seat of the Chrysos Heirs*
@@ -28,6 +28,8 @@ title: "Okhema"
 > - **Skyfire HQ:** deep in the city near the palace.
 > - **[[Brass Orthograph]]:** a clockwork workshop in the market district, kept by Mityphon.
 > - **[[Bronze Laurel]]:** the fighters' guild, run by Aktor.
+> - **The Spring Theater:** where [[Melitta]] is first viol.
+> - **The Upper Terraces:** home of [[Lady Myrrine]].
 > - **The statue of Kephale:** a giant figure holding up the planet with his hands.
 
 > [!tip] ◎ People
@@ -42,6 +44,11 @@ title: "Okhema"
 > - **[[Linnilae]]** (Allied): our staff at the Philoxenion.
 > - **[[Mityphon]]** (Allied): Antikytheran keeper of the Brass Orthograph.
 > - **[[Aktor]]** (Neutral): runs the Bronze Laurel.
+> - **[[Lycurgus]]** (Neutral): Antikytheran who collects shards.
+> - **[[Lady Myrrine]]** (Neutral): political figure from the Upper Terraces.
+> - **[[Lord Leontios]]** (Neutral): wants paper and ink that never fade.
+> - **[[Melitta]]** (Neutral): first viol of the Spring Theater.
+> - **[[Evandros]]** (Neutral): a guest at the party for Tribios.
 > - **[[Degenbrecher]]** (Neutral): self-proclaimed mightiest warrior of the Skyfire Dragons.
 
 > [!example]- 🎲 History with the party
@@ -52,3 +59,4 @@ title: "Okhema"
 > - **Tribios's briefing.** She showed us a giant mass of corruption on a map. We took the smaller tethers while the Heirs handled the main mass.
 > - **Session 18.** Aglaea gave us the Philoxenion.
 > - **Session 24.** Aglaea's public address announced the new Flame-Chase.
+> - **Session 42 (A Toast to Tribios).** A party for Tribios before she leaves.

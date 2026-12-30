@@ -52,15 +52,17 @@ Every session so far, newest at the bottom.
 - [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 4 - Janus’s Coreflame/Session 31 - The Mystic Forge and the Trial|Session 31: The Mystic Forge and the Trial]] · 9/8/26 · *25 Joy*
 - [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 4 - Janus’s Coreflame/Session 32 - Death Comes Knocking|Session 32: Death Comes Knocking]] · 9/22/26 · *25 Joy*
 
-### Arc 5: The Ring of Sigils (Session 33-37)
-- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 33 - A Quiet Day in Okhema|Session 33: A Quiet Day in Okhema]] · 10/6/26 · *27 Joy*
-- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 34 - Swallowed Whole|Session 34: Swallowed Whole]] · 10/13/26 · *28 Joy*
-- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 35 - The Seam-Mother|Session 35: The Seam-Mother]] · 10/20/26 · *28 Joy*
-- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 36 - The Seam-Mother Pt. 2|Session 36: The Seam-Mother Pt. 2]] · 10/27/26 · *28 Joy*
-- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 37 - The Horologion|Session 37: The Horologion]] · 11/3/26 · *28 Joy*
+### Arc 5: Between the flame chase (Session 33-42)
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 33 - A Quiet Day in Okhema|Session 33: A Quiet Day in Okhema]] · 10/6/26 · *27 Joy*
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 34 - Swallowed Whole|Session 34: Swallowed Whole]] · 10/13/26 · *28 Joy*
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 35 - The Seam-Mother|Session 35: The Seam-Mother]] · 10/20/26 · *28 Joy*
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 36 - The Seam-Mother Pt. 2|Session 36: The Seam-Mother Pt. 2]] · 10/27/26 · *28 Joy*
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 37 - The Horologion|Session 37: The Horologion]] · 11/3/26 · *28 Joy*
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 38 - Return to Tartarus|Session 38: Return to Tartarus]] · 11/10/26 · *1 Everday*
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 39 - Sangvuarios Pt. 1|Session 39: Sangvuarios Pt. 1]] · 11/17/26 · *1 Everday*
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 40 - Sangvuarios Pt. 2|Session 40: Sangvuarios Pt. 2]] · 11/24/26 · *1 Everday*
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 41 - Everyone Has Somewhere to Be|Session 41: Everyone Has Somewhere to Be]] · 12/1/26 · *3 Everday*
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 42 - A Toast to Tribios|Session 42: A Toast to Tribios]] · 12/22/26 · *6 Everday*
 
-### Arc 6 (Session 38-)
-- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 38 - Return to Tartarus|Session 38: Return to Tartarus]] · 11/10/26 · *1 Everday*
-- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 39 - Sangvuarios Pt. 1|Session 39: Sangvuarios Pt. 1]] · 11/17/26 · *1 Everday*
-- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 40 - Sangvuarios Pt. 2|Session 40: Sangvuarios Pt. 2]] · 11/24/26 · *1 Everday*
-- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 41 - Everyone Has Somewhere to Be|Session 41: Everyone Has Somewhere to Be]] · 12/1/26 · *3 Everday*
+### Arc 7: Styxia (Session 43-)
+- [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 7 - Styxia/Session 43 - The Road to Styxia|Session 43: The Road to Styxia]] · 12/29/26 · *7 Everday*

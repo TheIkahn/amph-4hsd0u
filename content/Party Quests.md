@@ -1,7 +1,7 @@
 ---
 tags: [quests, lorekeeper]
 source: "Quest tracker (2026-11-11) + LoreKeeper Notes - Astreas 4 (Google Doc)"
-updated: 2026-11-11
+updated: 2026-12-30
 title: "Party Quests"
 ---
 *Main and party quests from the quest tracker as of 2026-11-11. "Journal:" notes mark progress the tracker hadn't caught up on yet.*
@@ -19,7 +19,7 @@ title: "Party Quests"
 > - [ ] Find the enemies in Okhema who mean to take the Flame-Chase for themselves.
 > - [ ] Learn why no one can leave Amphoreus.
 > - [ ] Learn whose red cloth lay before the Temple of the Three Fates.
-> - [ ] Answer the call when the Chase moves again.
+> - [ ] Answer the call when the Chase moves again. *Journal: on the road to [[Styxia]] with Mydeimos, Castorice and [[Eulimenos]] (Session 43).*
 > - [ ] Stand with the Deliverer to the end of the Chase.
 >
 > **Janus's last words**
@@ -97,6 +97,26 @@ title: "Party Quests"
 > - [ ] Throw Terravox a welcoming party.
 > - [ ] Learn what has gone wrong.
 
+> [!example] Requests from the Party
+> **Taken by:** Delmore · **Location:** Okhema
+>
+> At the party for Tribios, Delmore asked the guests what they needed (Session 42).
+>
+> - [ ] **[[Degenbrecher]]:** gauntlets that "go bang" without hurting the wearer. Bang fists.
+> - [ ] **[[Lycurgus]]:** a record of an ordinary cup in Styxia: what people were drinking, how well used it is.
+> - [ ] **[[Lord Leontios]]:** paper that doesn't fade to dust, ink that never fades, and a fireproof case.
+> - [ ] **[[Lady Myrrine]]:** a stove that burns less and warms more in the cold months.
+> - [ ] **[[Commander Deva]]:** ropes that won't fray, salves that last past autumn, and lanterns that don't explode, in that order.
+> - [ ] **[[Mydeimos]]:** has many broken materials.
+
+> [!example] A Thousand Riddles
+> **Giver:** [[Tribios|Tribbie]]
+>
+> Tribbie has left to find the other Heirs and Titans, and many of her selves won't survive it. Mayuri asked for a thousand riddles when she gets back. She left one behind.
+>
+> - [ ] Answer her last riddle: *What do you carry every day that you never picked up?*
+> - [ ] Learn what the new chapter on Tribios in Mayuri's book means.
+
 > [!tip] 🛡️ Sir Caerwyn's leads (from the Lorekeeper Doc)
 > - [ ] **Soul trees.** Investigate the soul trees of the River of Souls in the lower strata of Janusopolis, a possible anchor point for a Path to Elderglen Hollow and its crafters.
 > - [ ] **Worthy Prey Ledger: Draconic Presence.** Deeper in the still-corrupted city, a draconic entity has left no trace of anyone who went to investigate it. Maybe an anchor for corruption like the Aboritious tree we fought when we all met.
@@ -107,4 +127,4 @@ title: "Party Quests"
 > - [x] **Jossum's Charity Run (request).** Aid distribution for the freed Furiae in the cleared sectors of Janusopolis. Completed solo by Kenkai.
 
 > [!info] 👤 Personal quests
-> Each character's own quests and Inspirations live on their page: [[Caledor]] · [[Delmore]] · [[Franzen Bonotelli]] · [[Kenkai Ventura]] · [[Mayuri]] · [[Sir Caerwyn Kyrn]] · [[Ulixes]] · [[Yuichi Highrose]] · [[Zuzros Rhiesis]]
+> Each character's own quests and Inspirations live on their page: [[Delmore]] · [[Franzen Bonotelli]] · [[Kenkai Ventura]] · [[Mayuri]] · [[Sir Caerwyn Kyrn]] · [[Yuichi Highrose]] · [[Zuzros Rhiesis]]. Former members: [[Caledor]] · [[Ulixes]]

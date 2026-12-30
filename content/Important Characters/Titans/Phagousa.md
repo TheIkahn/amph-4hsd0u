@@ -1,7 +1,7 @@
 ---
 tags: [titan, lorekeeper]
 source: "Tibits + Journal"
-updated: 2026-11-11
+updated: 2026-12-30
 title: "Phagousa"
 ---
 *Titan of Foundation · Ocean, storms, feasts*
@@ -26,6 +26,7 @@ title: "Phagousa"
 
 > [!tip] 🤝 Connections
 > - **[[Styxia]]** is devoted to Phagousa.
+> - **[[Eulimenos]]** heals with water she supplies.
 > - **[[Hysilens]]** (Helektra) is to cleanse the Ocean's Coreflame.
 
 > [!question]- ❓ Open Questions

@@ -7,7 +7,7 @@ icon-image: "![[Cyrene Book-icon.png]]"
 played: "11/10/26"
 tags: [session]
 ---
-*Arc 6 (Session 38-)*
+*Arc 5: Between the flame chase (Session 33-42)*
 
 Eosdas, 29 Month of Joy, 4931 - Pyrodas, 1 Month of Everday, 4931 (Mortdas, 29 Phareon, 808 - Middas, 1 Calantheion, 808)
 Yuichi got MVP 
@@ -30,4 +30,4 @@ Yuichi finds a door. there is a sequence of 5 doors. kenkai then slams the doors
 after a couple minutes we decide to go through that black wall and see theres more to the room. we investigate further find another door. Mayuri goes through and see its an empty room with two objects inside of it: Whismy-Bone Astragalos and Corrupted Lesser Insight. with nothing else we go back into the room and go up stairs in the back go down those stairs and run into another black wall that we cannot pass further. 
 
 ---
-← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 37 - The Horologion|Session 37: The Horologion]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 6/Session 39 - Sangvuarios Pt. 1|Session 39: Sangvuarios Pt. 1]] →
+← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 37 - The Horologion|Session 37: The Horologion]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 39 - Sangvuarios Pt. 1|Session 39: Sangvuarios Pt. 1]] →

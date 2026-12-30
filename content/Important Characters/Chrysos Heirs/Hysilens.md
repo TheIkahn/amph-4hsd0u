@@ -8,7 +8,7 @@ icon-image: "![[Hysilens-icon.png]]"
 aliases: [Helektra]
 tags: [npc, lorekeeper, chrysos-heir]
 source: "LoreKeeper Notes - Astreas 4 (Google Doc)"
-updated: 2026-11-11
+updated: 2026-12-30
 title: "Hysilens"
 ---
 *Character · NPC · Chrysos Heir*
@@ -32,7 +32,7 @@ title: "Hysilens"
 > Not yet seen. Renowned for both her martial skill and her music, especially on a seashell violin.
 
 > [!note] 📜 Background & History
-> **Known history:** From Styxia, a coastal city devoted to the Ocean Titan Phagousa. Served briefly as Knight Commander of Okhema. Closely tied to Cerydra (Heir of Talanton), whom she served as a loyal knight. She's been silent for years, so her location and status are uncertain.
+> **Known history:** From Styxia, a coastal city devoted to the Ocean Titan Phagousa. Served briefly as Knight Commander of Okhema. Closely tied to Cerydra (Heir of Talanton), whom she served as a loyal knight. She's been silent for years. She has been drinking herself into a stupor since her sister died (Session 43).
 
 > [!tip] 🤝 Relationships
 > **Allies:** [[Cerydra]], whom she served as a knight.
@@ -44,7 +44,9 @@ title: "Hysilens"
 
 > [!example]- 🎲 Session Log
 > - **Session 19.** Anaxagoras says she is in Styxia, drinking herself away.
+> - **Session 43 (The Road to Styxia).** On the road we learn she has been drinking herself into a stupor since her sister died.
 
 > [!question]- ❓ Open Questions
 > - What happened between her and Cerydra?
 > - Why did she stop being Knight Commander?
+> - Who was her sister, and how did she die?

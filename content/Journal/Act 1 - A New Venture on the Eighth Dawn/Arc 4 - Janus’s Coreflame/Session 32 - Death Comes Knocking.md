@@ -22,4 +22,4 @@ After the Electricity one fell, then came the Cold one. It was dispatched relati
 Afterwards, motherfucking Death came knocking at their door so they ran out the place. They went to go back to Okhema, made it back after a timeskip, and then my fucking shop got deleted before anyone could buy anything, but thankfully Claude is a G and got it back for me.
 
 ---
-← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 4 - Janus’s Coreflame/Session 31 - The Mystic Forge and the Trial|Session 31: The Mystic Forge and the Trial]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - The Ring of Sigils/Session 33 - A Quiet Day in Okhema|Session 33: A Quiet Day in Okhema]] →
+← [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 4 - Janus’s Coreflame/Session 31 - The Mystic Forge and the Trial|Session 31: The Mystic Forge and the Trial]] · [[Journal/Act 1 - A New Venture on the Eighth Dawn/Arc 5 - Between the flame chase/Session 33 - A Quiet Day in Okhema|Session 33: A Quiet Day in Okhema]] →
